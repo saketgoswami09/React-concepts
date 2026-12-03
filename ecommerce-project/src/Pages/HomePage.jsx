@@ -19,8 +19,13 @@ const HomePage = ({cart}) => {
   return (
     <>
       <title>HomePage</title>
+      
       <Header  cart = {cart}/>
+      
       <div className="home-page">
+        <div className="ad-space">
+        <h1>SALE 50% OFF</h1>
+      </div>
         <div className="products-grid">
           {products.map((product) => {
             return (

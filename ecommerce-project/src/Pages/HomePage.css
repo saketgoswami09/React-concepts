@@ -99,6 +99,19 @@
   height: 40px;
   margin-bottom: 5px;
 }
+.home-page .ad-space {
+  width: 100%;
+  margin-top: 20px;
+  height: 100px;
+  background-color: #ec8383;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+.home-page .ad-space h1 {
+  color: white;
+}
 
 .home-page .product-rating-container {
   display: flex;
